@@ -1,0 +1,16 @@
+# security (API key)
+secrets.h
+
+# compiled cpp files
+AutomatonCreator
+*.o
+
+# CMake Build files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Generated Data from Graphviz
+*.dot
+*.png
