@@ -4,7 +4,7 @@
 #include <cstdlib>
 #include <curl/curl.h> // API connection
 #include <nlohmann/json.hpp> // Json Parsing
-#include <secrets.h>
+#include "secrets.h"
 
 using namespace std;
 using json = nlohmann::json;
